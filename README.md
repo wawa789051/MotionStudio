@@ -1,4 +1,6 @@
 <img width="1280" height="360" alt="leverse_wordmark" src="https://github.com/user-attachments/assets/0174d967-d768-4c22-983f-9620e3b1fe7a" />
+#Motion Studioについて
+Motion studioはLeVERs'Eが作ったソフトです
 # Motion Studio インストール方法
 
 After Effects のような編集ソフトです。
