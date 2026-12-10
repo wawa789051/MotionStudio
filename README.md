@@ -1,7 +1,6 @@
 [README.md](https://github.com/user-attachments/files/36042624/README.md)
 <div align="center">
 
-<img src="assets/leverse_wordmark.png" alt="LeVERs'E Motion Studio" width="560">
 
 # Motion Studio
 
@@ -9,13 +8,6 @@
 
 made by **LeVERs'E**
 
-![platform](https://img.shields.io/badge/platform-Windows-0A0712?style=flat-square)
-![framework](https://img.shields.io/badge/.NET-10%20/%20WinForms-4F7BFF?style=flat-square)
-![version](https://img.shields.io/badge/version-1.0.1-22E0D6?style=flat-square)
-
-</div>
-
----
 
 ## 概要
 
@@ -50,12 +42,7 @@ PNG 連番や MP4 として書き出せます。コンポジションを重ね�
 
 ## スクリーンショット
 
-<!-- 画像を assets/ に置いて差し替えてください -->
-<div align="center">
-<img src="assets/screenshot.png" alt="Motion Studio screenshot" width="820">
-</div>
 
----
 
 ## インストール（通常の使い方）
 
