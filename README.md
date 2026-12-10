@@ -6,7 +6,6 @@
 
 **After Effects 風の、軽量モーショングラフィックス編集ソフト**
 
-made by **LeVERs'E**
 
 
 ## 概要
@@ -69,31 +68,6 @@ Windows SmartScreen や Norton などが「発行元不明」として警告を�
 
 ---
 
-## ソースからビルド（開発者向け）
-
-```bash
-# 1. 取得
-git clone https://github.com/wawa789051/MotionStudio.git
-cd MotionStudio
-
-# 2. 実行（.NET 10 SDK が必要）
-dotnet run --project MotionStudio
-```
-
-または **Visual Studio 2022 以降**で `MotionStudio.sln` を開き、`▶ 開始`（F5）で実行します。
-
-### インストーラーを作る
-リポジトリ直下の `build_setup.bat` をダブルクリックすると、
-バージョンを自動で上げて `MotionStudio_Setup_X.Y.Z.exe` を生成します。
-
-```bat
-build_setup.bat          :: パッチ +1 (1.0.1 -> 1.0.2)
-build_setup.bat minor    :: マイナー +1 (1.0.2 -> 1.1.0)
-build_setup.bat major    :: メジャー +1 (1.1.0 -> 2.0.0)
-build_setup.bat 1.2.3    :: 指定のバージョンに設定
-```
-
----
 
 ## 使い方 / ショートカット
 
